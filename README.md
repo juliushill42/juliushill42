@@ -152,3 +152,10 @@ Nashville, TN
 [titanuai.com](https://www.titanuai.com/) · [juliushill@titanuai.com](mailto:juliushill@titanuai.com)
 
 </div>
+
+## Shipped Release
+
+* **BuildProof v1.1.0** — Zero-dependency Go contract, build, test/vet, deploy, and receipt pipeline.
+  * Release & source: `https://github.com/juliushill42/buildproof/releases/tag/v1.1.0`
+  * Signing public key: `8b41cda53fbc4e2e3524a1ec7465e4508ef51e54d24663c11e16e07236825483`
+  * Target note: Shipped `dist/buildproof` binary was compiled in Termux for `android/arm64`; cross-compile for `linux/amd64` or `linux/arm64` as needed.
